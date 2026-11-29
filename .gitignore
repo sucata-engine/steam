@@ -1,0 +1,8 @@
+*.dll
+*.so
+*.dylib
+*.lib
+steam_appid.txt
+example/libs/
+example/build/
+example/sucata.lock
