@@ -12,7 +12,7 @@ Steamworks library not found. It is not shipped with this addon, because Valve's
          linux = "src://libs/steam/linux64/libsteam_api.so",
        },
      },
-See https://github.com/sucata-engine/sucata-steam#setup]]
+See https://github.com/sucata-engine/steam#setup]]
 
 local APP_ID_FILE = string.format("%s://%s", "src", "steam_appid.txt")
 

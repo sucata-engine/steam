@@ -1,4 +1,4 @@
-# sucata-steam
+# steam
 
 Steamworks for [Sucata](https://sucata.dev) games: achievements, stats, leaderboards, Steam Cloud, rich presence and the overlay, from Lua.
 
@@ -22,7 +22,7 @@ The addon talks to Valve's `steam_api` library through LuaJIT's FFI. It works on
 ### 1. Add the addon
 
 ```bash
-sucata add github:sucata-engine/sucata-steam
+sucata add github:sucata-engine/steam
 ```
 
 ### 2. Download the Steamworks SDK
@@ -56,7 +56,7 @@ return {
   name = "my-game",
 
   addons = {
-    steam = "github:sucata-engine/sucata-steam#^0.1.0",
+    steam = "github:sucata-engine/steam#^0.1.0",
   },
 
   native = {
