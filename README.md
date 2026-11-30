@@ -22,7 +22,7 @@ The addon talks to Valve's `steam_api` library through LuaJIT's FFI. It works on
 ### 1. Add the addon
 
 ```bash
-sucata add github:sucata-engine/steam
+sucata add steam
 ```
 
 ### 2. Download the Steamworks SDK
